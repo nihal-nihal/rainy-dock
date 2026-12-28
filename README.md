@@ -2,9 +2,9 @@
 
 [Try it on your phone](https://nihal-nihal.github.io/rainy-dock/)
 
-Raindrops splash against the moving dock icons. Switch on Storm for heavier rain.
+Rain falls across a clouded background and breaks into droplets on impact with each icon.
 
-**Gesture** — Drag to steer the rain and lift the icons. Use the circular arrow to reset.
+**Gesture** — Move a finger to change the wind. Use the circular arrow to reset.
 
 A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1573335085708869635). Independent browser implementation, with no embedded reference footage or third-party runtime.
 
